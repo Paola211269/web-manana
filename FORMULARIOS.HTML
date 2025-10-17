@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ES">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMULARIOS EN HTML</title>
+</head>
+<body>
+   <H1>FORMULARIOS EN HTML</H1> 
+   <H2>Vamos a usar INPUTS</H2>
+   <l action="#">
+    <label for=""> Identificación:</label>
+    <input type="text">
+    <br>
+<label for="">Nombre</label>
+<input type="text">
+<br>
+<label for="">celular</label>
+<input type="number">
+<br>
+<label for="">Correo Electrónico</label>
+<input type="email" name="pasara74@gmail.com" id="">
+<br>
+<label for="">color</label>
+<input type="color" name="" id="">
+<br>
+<label for="">Fecha de nacimiento</label>
+<input type="date" name="" id="">
+<br>
+<label for="">hora actual</label>
+<input type="time">
+<br>
+<label for="">Carga tu foto</label>
+<input type="file">
+<br>
+<label for="">Valor oculto</label>
+<input type="hidden" value="7856">
+<br><label for="">Deporte que te gusta</label>
+<br>
+<input type="radio" name="deportes"><span>futbol</span>
+<input type="radio" name="deportes"><span>baloncesto</span>
+<input type="radio" name="deportes"><span>natación</span>
+<br>
+<label for="">hobbies</label><br>
+<input type="checkbox" name="" id="p1"><label for="p1">leer</label><br>
+<input type="checkbox" name="" id="p1" checked disabled><label for="p1">comer</label><br>
+<input type="checkbox" name="" id="p1"><label for="p1">dormir</label><br>
+<input type="submit" value="guardar">
+<br>
+<label for="">contraseña</label>
+<input type="password" required placehorder="son 4 digitos" maxlength="4">
+   </form>
+   <h2>Aqui vienen las listas desplegables</h2>
+   <form action="htpp://google.com">
+<fieldset title="listas desplegables">
+<legend>deportes</legend>
+<select required>
+    <option value="d1">Seleccione un Deporte</option>
+    <option value="d2" selected>voleyball</option>
+    <option value="d3" disabled>baseball</option>
+    <option value="d4">futbol</option>
+</select>
+</fieldset>
+<fieldset>
+    <legend>ubicacion</legend>
+    <select>
+<optgroup label="Cundinarca">
+    <option value="">Funza</option>
+    <option value="">Mosquera</option>
+    <option value="">Chía</option>
+</optgroup>
+<optgroup label="Cesar">
+    <option value="">Valledupar</option>
+    <option value="">Bosconia</option>
+    <option value="">Aguachica</option>
+</optgroup>
+    </select>
+    <br>
+    <label for="des"> descripcion</label><br>
+    <textarea id="des" rows="20"></textarea>
+</fieldset>
+<input type="submit" value="enviar">
+<input type="reset" value="cancelar">
+<input type="button" value="boton desactivado">
+   </form>
+</body>
+</html>
